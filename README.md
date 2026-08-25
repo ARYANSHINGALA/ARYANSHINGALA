@@ -1,6 +1,45 @@
-## Hi there 👋
-# 💫 About Me:
-<br><br>I am a motivated **Fresher Data Analyst** with a strong foundation in data analysis, statistics, and problem-solving. I enjoy working with raw data, cleaning it, and transforming it into meaningful insights that support better decision-making. I have hands-on experience with academic projects and practice datasets, where I analyzed trends, patterns, and business metrics.<br><br>I am skilled in **Python (Pandas, NumPy, Matplotlib)**, **SQL**, and **Excel**, and I have a basic understanding of **data visualization tools** like Power BI / Tableau. I am comfortable writing queries, creating dashboards, and presenting insights in a clear and structured manner. I also have a good understanding of descriptive statistics, data preprocessing, and exploratory data analysis (EDA).<br><br>As a fresher, I am eager to learn, adaptable, and committed to continuous improvement. I am looking for an entry-level opportunity where I can apply my analytical skills, grow under expert guidance, and contribute to data-driven solutions that add real value to the organization.<br><br>
+# 👋 Hi, I'm Aryan Shingala
+
+### 📊 Data Analyst | Data Engineer | Python | SQL | Power BI
+
+I'm a motivated and detail-oriented **Data Analyst & aspiring Data Engineer** with a strong interest in transforming raw data into meaningful insights and building reliable data solutions.
+
+I enjoy working with **data cleaning, exploratory data analysis, SQL, dashboards, ETL pipelines, and data engineering technologies**. I continuously improve my technical skills by working on real-world projects, datasets, internships, and hands-on experiments.
+
+---
+
+## 💫 About Me
+
+- 🎓 B.Sc IT student with a strong interest in **Data Analytics & Data Engineering**
+- 📊 Passionate about transforming raw data into actionable business insights
+- 🐍 Working with **Python, Pandas, NumPy, Matplotlib**
+- 🗄️ Experienced with **SQL, MySQL & PostgreSQL**
+- 📈 Building interactive dashboards using **Power BI & Excel**
+- 🔄 Interested in **ETL, Data Cleaning, Data Transformation & Data Pipelines**
+- ⚡ Exploring **PySpark, Kafka, Snowflake & modern data engineering technologies**
+- 🧹 Experienced in handling missing values, duplicates, data validation and preprocessing
+- 📊 Interested in **EDA, descriptive statistics and business analytics**
+- 🚀 Currently improving my skills through internships and real-world projects
+- 💡 Always learning, experimenting and building something new
+
+---
+
+## 🧑‍💻 What I Do
+
+```text
+📥 Data Collection
+      ↓
+🧹 Data Cleaning & Preprocessing
+      ↓
+🔄 Data Transformation / ETL
+      ↓
+🗄️ Database Management
+      ↓
+📊 Data Analysis
+      ↓
+📈 Dashboard & Visualization
+      ↓
+💡 Business Insights
 
 
 ## 🌐 Socials:
