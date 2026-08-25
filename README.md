@@ -22,11 +22,11 @@ I enjoy working with **data cleaning, exploratory data analysis, SQL, dashboards
 - 🚀 Currently improving my skills through internships and real-world projects
 - 💡 Always learning, experimenting and building something new
 
----
+
 
 ## 🧑‍💻 What I Do
 
-```text
+
 📥 Data Collection
       ↓
 🧹 Data Cleaning & Preprocessing
@@ -58,18 +58,4 @@ I enjoy working with **data cleaning, exploratory data analysis, SQL, dashboards
 ---
 [![](https://visitcount.itsvg.in/api?id=ARYANSHINGALA&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<!--
-**ARYANSHINGALA/ARYANSHINGALA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
